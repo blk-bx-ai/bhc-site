@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Health Connect – staff health cover</title>
+<meta name="description" content="Business Health Connect helps UK businesses start a conversation with an adviser about staff health cover.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:200 800;font-display:swap;src:url(assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2")}
+body{margin:0}
+a{color:#2e112d}a:hover{color:#b81458}
+.wrap{width:min(100% - 2rem,76rem);margin-inline:auto}
+@media (min-width:640px){.wrap{width:min(100% - 6rem,76rem)}}
+.skip{position:absolute;left:-9999px;top:12px;z-index:20;background:#f8e18c;color:#2e112d;padding:10px 16px;border-radius:12px;font-weight:800}
+.skip:focus{left:16px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b81458;outline-offset:4px}
+.foot a:focus-visible{outline-color:#f8e18c}
+.navlink{text-decoration:none;color:#2e112d;transition:background .15s}
+.navlink:hover{background:#f8e18c;color:#2e112d}
+.btn{text-decoration:none;transition:background .15s,color .15s,transform .2s}
+.btn-plum:hover{background:#431c42;color:#fbf6f0}
+.btn-pink:hover{background:#b81458;color:#fbf6f0}
+.btn-cream:hover{background:#f8e18c;color:#2e112d;transform:translateY(-2px)}
+.btn-outline:hover{background:#fbf6f0;color:#2e112d !important;transform:translateY(-2px)}
+.route{transition:border-color .15s}
+.route:hover{border-color:#d7196a}
+.route a{color:#fbf6f0}.route a:hover{color:#f8e18c}
+.ph{background:#f8e18c;color:#2e112d;padding:0 4px;border-radius:4px}
+.nav-desktop{display:flex}
+.nav-mobile{display:none}
+@media (max-width:1180px){.nav-desktop{display:none}.nav-mobile{display:block}}
+.nav-mobile summary{list-style:none}
+.nav-mobile summary::-webkit-details-marker{display:none}
+.faq summary{list-style:none;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq .chev{transition:transform .2s}
+.faq[open] .chev{transform:rotate(180deg);background:#d7196a;color:#fbf6f0}
+.input::placeholder{color:#2e112d80}
+.input:focus{outline:none;border-color:#d7196a;box-shadow:0 0 0 2px #d7196a}
+.foot a{color:#fbf6f0cc;text-decoration:none}
+.foot a:hover{color:#f8e18c}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+.hnav{text-decoration:none;color:#fbf6f0;transition:background .15s,color .15s}
+.hnav:hover{background:#f8e18c;color:#2e112d}
+.site-head a:focus-visible,.site-head summary:focus-visible{outline-color:#f8e18c}
+.marquee-track img{filter:grayscale(1);opacity:.55;transition:filter .25s ease,opacity .25s ease}
+.marquee-track li:hover img{filter:none;opacity:1}
+@keyframes bhc-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-track{animation:bhc-marquee 44s linear infinite}
+.marquee:hover .marquee-track,.marquee:focus-within .marquee-track{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}.marquee-dup{display:none !important}.marquee{overflow-x:auto !important;-webkit-mask-image:none !important;mask-image:none !important;scrollbar-width:thin}}
+.hl{background:linear-gradient(transparent 56%,#f8e18c 56%,#f8e18c 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.txt-link:hover{color:#2e112d}
+@media (max-width:767px){.plain-photo{aspect-ratio:4 / 3 !important}}
+@media (max-width:767px){.step-row{grid-template-columns:1fr !important;gap:12px !important;padding:28px 0 !important}.callout{margin-right:0 !important}.plain{padding:80px 0 88px !important}.stat{padding:80px 0 !important}.plain-wrap{gap:40px !important}}
+.menu-row{position:relative}
+.menu-link{transition:color .2s ease}
+.menu-link:focus-visible,.site-head .btn:focus-visible,.site-head a:focus-visible{outline:3px solid #f8e18c;outline-offset:2px}
+@media (max-width:1079px){.hdr-right{flex:1 1 100%;order:3;justify-content:flex-end}}
+.mnav{display:none}
+.mnav-btn{list-style:none;display:flex;align-items:center;gap:8px;padding:10px 16px 10px 12px;border:1.5px solid #fbf6f099;border-radius:12px;color:#fbf6f0;font-size:15px;font-weight:700;line-height:1.4;cursor:pointer;user-select:none}
+.mnav-btn::-webkit-details-marker{display:none}
+.mnav-btn:hover{background:#fbf6f01a}
+.mnav-btn:focus-visible{outline:3px solid #f8e18c;outline-offset:2px}
+.mnav-ico-close{display:none}
+.mnav[open] .mnav-ico-open{display:none}
+.mnav[open] .mnav-ico-close{display:block}
+.mnav-panel{position:absolute;left:0;right:0;top:100%;z-index:5;display:flex;flex-direction:column;gap:16px;padding:12px 0 24px;background:#d7196a;box-shadow:0 0 0 100vmax #d7196a;clip-path:inset(0 -100vmax);border-top:1px solid #fbf6f033}
+.mnav-link{display:block;padding:12px 16px;border-radius:12px;font-size:18px;line-height:1.4;font-weight:700;color:#fbf6f0;text-decoration:none}
+.mnav-link:hover{background:#fbf6f01a;color:#fbf6f0}
+.mnav-link[aria-current=page]{background:#f8e18c;color:#2e112d}
+.mnav-link:focus-visible,.mnav-cta:focus-visible{outline:3px solid #f8e18c;outline-offset:2px}
+.mnav-cta{display:block;text-align:center;padding:14px 20px;border-radius:12px;background:#fbf6f0;color:#2e112d;font-size:16px;font-weight:700}
+@media (max-width:767px){.hdr-right{display:none !important}.mnav{display:block}}
+@media (max-width:479px){.site-head .wrap{column-gap:12px !important}.logo-link{gap:8px !important}.logo-link svg{width:44px;height:44px}.logo-name{font-size:14px !important}.logo-tag{font-size:9px !important}.mnav-btn{padding:10px 12px}.mnav-btn span{display:none}}
+.ink-travel{transition:opacity .35s ease-out}
+.hdr-cta:focus-visible{outline:3px solid #f8e18c;outline-offset:2px}
+@media (min-width:1080px){.menu-row{flex:none}}
+@media (prefers-reduced-motion:reduce){.ink-travel,.menu-link,.hdr-cta{transition:none !important}}
+/*motion:start*/
+[data-count]::before{content:attr(data-count)}
+.step-row{position:relative}
+.step-row::after,.step-row:first-child::before{content:"";position:absolute;left:0;right:0;height:1px;background:#2e112d40;transform-origin:0 50%}
+.step-row::after{bottom:0}.step-row:first-child::before{top:0}
+.motion [data-rv],.motion [data-rv=lines] .rv-line{transition:transform .6s cubic-bezier(.2,.8,.2,1),clip-path .6s cubic-bezier(.2,.8,.2,1)}
+.motion [data-rv]:not([data-rv=lines]):not([data-in]),.motion [data-rv=lines]:not([data-in]) .rv-line{transform:translateY(100%);clip-path:inset(-.3em -1em 100% -1em)}
+.motion [data-rv][data-in],.motion [data-rv=lines][data-in] .rv-line{clip-path:inset(-.3em -1em -.3em -1em)}
+.motion [data-rv=lines] .rv-line{display:block}
+.motion [data-rv]+p{transition:opacity .6s .18s,transform .6s .18s cubic-bezier(.2,.8,.2,1)}
+.motion [data-rv]:not([data-in])+p{opacity:0;transform:translateY(14px)}
+.motion .hl{background-size:0% 100%;background-repeat:no-repeat;background-position:0 0;transition:background-size .9s cubic-bezier(.6,0,.2,1)}
+.motion .hl[data-in]{background-size:100% 100%}
+.motion .step-row::after,.motion .step-row:first-child::before{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.motion .step-row:not([data-in])::after,.motion .step-row:first-child:not([data-in])::before{transform:scaleX(0)}
+.motion .btn-cream{translate:var(--mx,0px) var(--my,0px)}
+.motion .btn-cream[data-mag=on]{transition:background .15s,color .15s,transform .2s,translate .15s ease-out}
+.motion .btn-cream[data-mag=off]{transition:background .15s,color .15s,transform .2s,translate .7s cubic-bezier(.3,1.7,.5,1)}
+/*motion:end*/
+.menu-link{color:#fbf6f0}.menu-link[aria-current=page],.menu-link.is-hover{color:#2e112d}
+.ink-rest{opacity:0}
+</style>
+</head>
+<body>
+<div style="font-family: &quot;Plus Jakarta Sans&quot;, system-ui, sans-serif; color: #2e112d; background: #fbf6f0; line-height: 1.5; -webkit-font-smoothing: antialiased; position: relative">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head" style="background: #d7196a; color: #fbf6f0">
+<div class="wrap" style="position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; padding: 20px 0 20px">
+<a class="logo-link" href="index.html" aria-label="Business Health Connect home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f8e18c">
+<svg viewBox="0 0 24 24" width="60" height="60" fill="none" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5C12 20.5 3.4 15.3 3.4 9.6C3.4 6.5 5.7 4.4 8.5 4.4C10.2 4.4 11 5.3 12 6.3L15.17 9.63" stroke="#f8e18c"></path><path d="M15.25 7.64L15.17 9.63L13.17 9.62" stroke="#f8e18c"></path><path d="M12 20.5C12 20.5 20.6 15.3 20.6 9.6C20.6 6.5 18.3 4.4 15.5 4.4C13.8 4.4 13 5.3 12 6.3L8.83 9.63" stroke="#f8e18c"></path><path d="M8.75 7.64L8.83 9.63L10.83 9.62" stroke="#f8e18c"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 2px">
+<span class="logo-name" style="font-size: 15px; line-height: 1.15; font-weight: 800; letter-spacing: -0.01em; color: #f8e18c; white-space: nowrap">Business Health Connect</span>
+<span class="logo-tag" style="font-size: 10px; line-height: 1.3; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #fbf6f0; white-space: nowrap">Staff health cover</span>
+</span>
+</a>
+<details class="mnav">
+<summary class="mnav-btn" aria-label="Menu"><svg class="mnav-ico-open" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="mnav-ico-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg><span>Menu</span></summary>
+<div class="mnav-panel">
+<nav aria-label="Main" style="display: flex; flex-direction: column; gap: 4px">
+<a class="mnav-link" href="index.html" aria-current="page">Home</a>
+<a class="mnav-link" href="why-it-matters.html">Why it matters</a>
+<a class="mnav-link" href="how-it-works.html">How it works</a>
+<a class="mnav-link" href="about.html">About</a>
+</nav>
+<a class="btn btn-cream mnav-cta" href="contact.html">Arrange a conversation</a>
+</div>
+</details>
+<div class="hdr-right" style="display: flex; align-items: center; min-width: 0">
+<nav class="menu-row" aria-label="Main" style="display: flex; align-items: center; gap: 2px; height: 48px; min-width: 0">
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute"><defs><filter id="bhc-goo" x="-10%" y="-80%" width="120%" height="260%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="11" result="blur"></feGaussianBlur><feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -12" result="goo"></feColorMatrix></filter></defs></svg>
+<div class="ink" aria-hidden="true" style="position: absolute; top: 0; left: 0; height: 48px; filter: url(#bhc-goo); pointer-events: none">
+<span class="ink-rest" style="position: absolute; top: 0; left: 0; height: 0; width: 0; background: #f8e18c; border-radius: 9999px"></span>
+<div class="ink-travel" style="position: absolute; inset: 0; opacity: 0">
+<span class="ink-drop" style="position: absolute; top: 0; left: 0; height: 0; width: 0; background: #f8e18c; border-radius: 9999px"></span>
+<span class="ink-drop" style="position: absolute; top: 0; left: 0; height: 0; width: 0; background: #f8e18c; border-radius: 9999px"></span>
+<span class="ink-drop" style="position: absolute; top: 0; left: 0; height: 0; width: 0; background: #f8e18c; border-radius: 9999px"></span>
+</div>
+</div>
+<a class="menu-link" href="index.html" aria-current="page" style="position: relative; z-index: 1; flex: none; padding: 10px 12px; border-radius: 9999px; font-size: 15px; line-height: 1.4; font-weight: 700; white-space: nowrap; text-decoration: none">Home</a>
+<a class="menu-link" href="why-it-matters.html" style="position: relative; z-index: 1; flex: none; padding: 10px 12px; border-radius: 9999px; font-size: 15px; line-height: 1.4; font-weight: 700; white-space: nowrap; text-decoration: none">Why it matters</a>
+<a class="menu-link" href="how-it-works.html" style="position: relative; z-index: 1; flex: none; padding: 10px 12px; border-radius: 9999px; font-size: 15px; line-height: 1.4; font-weight: 700; white-space: nowrap; text-decoration: none">How it works</a>
+<a class="menu-link" href="about.html" style="position: relative; z-index: 1; flex: none; padding: 10px 12px; border-radius: 9999px; font-size: 15px; line-height: 1.4; font-weight: 700; white-space: nowrap; text-decoration: none">About</a>
+</nav>
+<a class="btn btn-cream hdr-cta" href="contact.html" style="flex: none; margin-left: 16px; padding: 12px 20px; border-radius: 12px; background: #fbf6f0; color: #2e112d; font-size: 16px; font-weight: 700; white-space: nowrap">Arrange a conversation</a>
+</div>
+</div>
+</header>
+
+<main id="main">
+
+<section aria-labelledby="hero-h" style="background: #d7196a; color: #fbf6f0; padding: 44px 0 96px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 7 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<h1 id="hero-h" style="margin: 0; font-size: clamp(36px, 5vw, 56px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; max-width: 16ch">Health cover for the people <span style="color: #f8e18c">behind your business.</span></h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.625; font-weight: 500; max-width: 36rem">We help businesses find a staff health scheme that fits their team and their budget. We’ll start with a conversation, and we’ll tell you plainly what a scheme includes and what it costs.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px">
+<a class="btn btn-cream" href="contact.html" style="padding: 16px 28px; border-radius: 12px; background: #fbf6f0; color: #2e112d; font-size: 16px; font-weight: 700; box-shadow: 0 20px 45px -12px rgba(46,17,45,.16)">Arrange a conversation</a>
+<a class="btn btn-outline" href="how-it-works.html" style="padding: 14px 26px; border-radius: 12px; border: 2px solid #fbf6f0cc; color: #fbf6f0; font-size: 16px; font-weight: 700">How it works</a>
+</div>
+</div>
+
+<figure style="flex: 5 1 260px; min-width: 0; margin: 0; aspect-ratio: 4 / 5; max-height: 560px; overflow: hidden; border-radius: 24px">
+<img src="assets/img/hands.jpg" alt="Four people holding one another’s wrists over a desk." style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(1); mix-blend-mode: multiply; opacity: 0.5">
+</figure>
+</div>
+</section>
+
+<section class="stat" data-stat aria-labelledby="stat-h" style="background: #fbf6f0; color: #2e112d; padding: 120px 0; border-bottom: 1px solid #2e112d1a">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 56px 104px">
+<div data-dial aria-hidden="true" style="position: relative; flex: 0 0 auto; width: clamp(240px, 28vw, 340px); aspect-ratio: 1 / 1">
+<svg viewBox="0 0 200 200" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform: rotate(-90deg)">
+<circle cx="100" cy="100" r="96" fill="none" stroke="#2e112d14" stroke-width="5"></circle>
+<circle data-ring cx="100" cy="100" r="96" fill="none" stroke="#f8e18c" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100" style="stroke-dashoffset: 87"></circle>
+</svg>
+<div style="position: absolute; inset: 8%; border-radius: 50%; background: #d7196a; display: flex; align-items: center; justify-content: center">
+<p style="margin: 0; display: flex; align-items: flex-start; font-size: clamp(68px, 8vw, 104px); line-height: 1; font-weight: 800; letter-spacing: -0.045em; color: #f8e18c; font-variant-numeric: tabular-nums"><span style="font-size: 0.28em; line-height: 1; margin: 0.45em 0.4em 0 0; color: #fbf6f0; font-weight: 700; letter-spacing: 0">only</span><span data-count="13" data-target="13" style="display: inline-block; min-width: 2ch; text-align: right"></span><span style="font-size: 0.5em; margin: 0.12em 0 0 0.06em; color: #fbf6f0">%</span></p>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; max-width: 36rem; display: flex; flex-direction: column; gap: 20px">
+<h2 id="stat-h" style="margin: 0; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -0.03em; color: #2e112d; text-wrap: balance">of UK workers say they have private medical healthcare through work.</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #2e112dcc">Offering cover is one of the simplest ways a growing team can stand out.</p>
+<p style="margin: 8px 0 0; font-size: 13px; line-height: 1.55; color: #2e112db3">Source: Westfield Health survey of 2,002 UK workers, reported by Cover Magazine, March 2026.</p>
+</div>
+</div>
+</section>
+
+<section id="insurers" aria-labelledby="ins-h" style="background: #fbf6f0; padding: 56px 0; border-bottom: 1px solid #2e112d1a">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 24px">
+<h2 id="ins-h" style="margin: 0; font-size: 20px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; color: #6e6a66; text-align: center">Insurers your adviser can talk you through</h2>
+<div class="marquee" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)">
+<ul class="marquee-track" style="margin: 0; padding: 0 120px 0 0; list-style: none; display: flex; gap: 120px; width: max-content">
+<li style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/bupa.webp" alt="Bupa" style="display: block; height: 52px; width: 52px; border-radius: 4px"></li>
+<li style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/axa-health.svg" alt="AXA Health" style="display: block; height: 40px; width: auto"></li>
+<li style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/vitality.svg" alt="Vitality" style="display: block; height: 50px; width: 50px"></li>
+<li style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/aviva.svg" alt="Aviva" style="display: block; height: 48px; width: auto"></li>
+<li style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/wpa.svg" alt="WPA" style="display: block; height: 44px; width: auto"></li>
+<li style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/the-exeter.svg" alt="The Exeter" style="display: block; height: 40px; width: auto"></li>
+<li class="marquee-dup" aria-hidden="true" style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/bupa.webp" alt="" style="display: block; height: 52px; width: 52px; border-radius: 4px"></li>
+<li class="marquee-dup" aria-hidden="true" style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/axa-health.svg" alt="" style="display: block; height: 40px; width: auto"></li>
+<li class="marquee-dup" aria-hidden="true" style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/vitality.svg" alt="" style="display: block; height: 50px; width: 50px"></li>
+<li class="marquee-dup" aria-hidden="true" style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/aviva.svg" alt="" style="display: block; height: 48px; width: auto"></li>
+<li class="marquee-dup" aria-hidden="true" style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/wpa.svg" alt="" style="display: block; height: 44px; width: auto"></li>
+<li class="marquee-dup" aria-hidden="true" style="flex: none; height: 72px; display: flex; align-items: center; justify-content: center"><img src="assets/logos/the-exeter.svg" alt="" style="display: block; height: 40px; width: auto"></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="plain" aria-labelledby="plain-h" style="background: #fffdf9; color: #2e112d; padding: 128px 0 136px">
+<div class="wrap plain-wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px 80px">
+<figure class="plain-photo" style="flex: 4 1 260px; min-width: 0; margin: 0; aspect-ratio: 4 / 5; max-height: 480px; overflow: hidden; border-radius: 24px">
+<img src="assets/img/planning.jpg" alt="Two people’s hands over a desk, one making notes on a printed plan beside two laptops." style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(1); mix-blend-mode: multiply; opacity: 0.9">
+</figure>
+<div style="flex: 6 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 id="plain-h" style="margin: 0; font-size: clamp(38px, 5.4vw, 68px); line-height: 1.04; font-weight: 800; letter-spacing: -0.04em; color: #2e112d; max-width: 13ch">Staff health cover shouldn’t <span class="hl">need a translator.</span></h2>
+<p style="margin: 0; max-width: 34rem; font-size: 18px; line-height: 1.7; color: #2e112dcc">Most growing teams put health cover off. It feels complicated, it sounds expensive, and there’s always something more urgent on the list.</p>
+<p style="margin: 0; max-width: 34rem; font-size: 18px; line-height: 1.7; color: #2e112dcc">We keep it simple. We lay out what a scheme includes and what it costs, in plain English, so you can decide whether it’s right for your team.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="cta-h" style="background: #2e112d; color: #fbf6f0; padding: 88px 0; border-bottom: 1px solid #fbf6f01f">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 40rem">
+<h2 id="cta-h" style="margin: 0; font-size: clamp(28px, 4vw, 36px); line-height: 1.2; font-weight: 800">Ready when you are.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #fbf6f0d9">Tell us a little about your team and we’ll find a time to talk. No obligation, no hard sell.</p>
+</div>
+<a class="btn btn-cream" href="contact.html" style="padding: 16px 28px; border-radius: 12px; background: #fbf6f0; color: #2e112d; font-size: 16px; font-weight: 700; box-shadow: 0 20px 45px -12px rgba(46,17,45,.16)">Arrange a conversation</a>
+</div>
+</section>
+
+</main>
+
+<footer class="foot" style="background: #2e112d; color: #fbf6f0; padding: 48px 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5C12 20.5 3.4 15.3 3.4 9.6C3.4 6.5 5.7 4.4 8.5 4.4C10.2 4.4 11 5.3 12 6.3L15.17 9.63" stroke="#f8e18c"></path><path d="M15.25 7.64L15.17 9.63L13.17 9.62" stroke="#f8e18c"></path><path d="M12 20.5C12 20.5 20.6 15.3 20.6 9.6C20.6 6.5 18.3 4.4 15.5 4.4C13.8 4.4 13 5.3 12 6.3L8.83 9.63" stroke="#f8e18c"></path><path d="M8.75 7.64L8.83 9.63L10.83 9.62" stroke="#f8e18c"></path></svg>
+<span style="display: flex; flex-direction: column">
+<span style="font-size: 20px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; color: #f8e18c">Business Health Connect</span>
+<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.025em; text-transform: uppercase; color: #f44d95; line-height: 1.4">Staff health cover</span>
+</span>
+</div>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 16px; font-weight: 600">
+<a href="faqs.html">FAQs</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy notice</a>
+</nav>
+</div>
+<div style="border-top: 1px solid #fbf6f026; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; line-height: 1.4; color: #fbf6f0cc">
+<p style="margin: 0">Business Health Connect is run by Danny Maddock. It introduces businesses to advisers and does not give insurance advice.</p>
+<p style="margin: 0">© 2026 Business Health Connect</p>
+</div>
+</div>
+</footer>
+</div>
+<script src="assets/js/menu.js" defer></script>
+<script src="assets/js/motion.js" defer></script>
+</body>
+</html>
